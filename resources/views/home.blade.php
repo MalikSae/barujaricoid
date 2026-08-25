@@ -44,7 +44,7 @@
             </div>
 
             <div class="hero-image reveal delay-200">
-                <img src="images/hero.jpg" alt="Produk Barujari — Air Mineral dari Gunung Rinjani">
+                <img src="{{ asset('images/hero.jpg') }}" alt="Produk Barujari — Air Mineral dari Gunung Rinjani">
             </div>
 
             <div class="hero-stats reveal delay-300">
@@ -95,6 +95,13 @@
                     </div>
                     <h3 class="feature-title">Halal & tersertifikasi</h3>
                     <p class="feature-desc">Sertifikasi Halal dan memenuhi standar BPOM.</p>
+                    <a href="{{ route('legalitas') }}" class="feature-link">
+                        <span>Lihat Sertifikat</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14"/>
+                            <path d="m12 5 7 7-7 7"/>
+                        </svg>
+                    </a>
                 </div>
                 <div class="feature-card reveal">
                     <div class="feature-icon">
@@ -107,7 +114,7 @@
                         </svg>
                     </div>
                     <h3 class="feature-title">Antar ke pintu rumah</h3>
-                    <p class="feature-desc">Pengiriman setiap hari 06.00–21.00 WITA ke seluruh Lombok.</p>
+                    <p class="feature-desc">Pengiriman setiap hari 08.00–22.00 WITA ke seluruh Lombok.</p>
                 </div>
                 <div class="feature-card reveal">
                     <div class="feature-icon">
@@ -188,9 +195,9 @@
                 </div>
                 <div class="product-card reveal">
                     <div class="product-img">
-                        <img src="images/produk/220ML.png" alt="Gelas 220ml" loading="lazy">
+                        <img src="images/produk/220ML.png" alt="Gelas 200ml" loading="lazy">
                     </div>
-                    <h3 class="product-name">Gelas 220ml</h3>
+                    <h3 class="product-name">Gelas 200ml</h3>
                 </div>
             </div>
 
@@ -209,8 +216,8 @@
 
             <div class="rinjani-stats reveal delay-300">
                 <div class="r-stat-item">
-                    <div class="r-stat-num"><span class="counter" data-target="3726">0</span>m</div>
-                    <div class="r-stat-label">Ketinggian Rinjani</div>
+                    <div class="r-stat-num">±<span class="counter" data-target="445">0</span> mdpl</div>
+                    <div class="r-stat-label">Sumber Mata Air</div>
                 </div>
                 <div class="r-stat-item">
                     <div class="r-stat-num">pH 7.4</div>
@@ -264,7 +271,7 @@
                                     <polyline points="12 6 12 12 16 14" />
                                 </svg>
                             </div>
-                            <div class="contact-text">Senin–Sabtu, 06.00–21.00 WITA</div>
+                            <div class="contact-text">Senin–Sabtu, 08.00–22.00 WITA</div>
                         </div>
                         <div class="contact-item">
                             <div class="contact-icon">

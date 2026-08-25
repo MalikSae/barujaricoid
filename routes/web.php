@@ -14,3 +14,7 @@ Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 Route::get('/blog/kategori/{category}', [BlogController::class, 'category'])->name('blog.category');
 Route::get('/blog/{post}', [BlogController::class, 'show'])->name('blog.show');
 
+Route::get('/legalitas', function () {
+    return view('legalitas');
+})->name('legalitas');
+

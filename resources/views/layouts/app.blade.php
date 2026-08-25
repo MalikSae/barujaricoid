@@ -415,6 +415,23 @@
             color: var(--gray);
         }
 
+        .feature-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 12px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .feature-link:hover {
+            color: var(--primary-dark);
+            gap: 9px;
+        }
+
         /* 4. PRODUK */
         .products {
             padding: 80px 0;
@@ -751,6 +768,7 @@
                 <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Beranda</a></li>
                 <li><a href="{{ route('home') }}#tentang">Tentang</a></li>
                 <li><a href="{{ route('home') }}#produk">Produk</a></li>
+                <li><a href="{{ route('legalitas') }}" class="{{ request()->routeIs('legalitas') ? 'active' : '' }}">Legalitas</a></li>
                 <li><a href="{{ route('blog.index') }}" class="{{ request()->is('blog*') ? 'active' : '' }}">Blog</a></li>
                 <li><a href="{{ route('home') }}#kontak">Kontak</a></li>
             </ul>
@@ -768,6 +786,7 @@
             <a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}" @click="open = false">Beranda</a>
             <a href="{{ route('home') }}#tentang" @click="open = false">Tentang</a>
             <a href="{{ route('home') }}#produk" @click="open = false">Produk</a>
+            <a href="{{ route('legalitas') }}" class="{{ request()->routeIs('legalitas') ? 'active' : '' }}" @click="open = false">Legalitas</a>
             <a href="{{ route('blog.index') }}" class="{{ request()->is('blog*') ? 'active' : '' }}" @click="open = false">Blog</a>
             <a href="{{ route('home') }}#kontak" @click="open = false">Kontak</a>
             <a href="https://app.barujari.co.id" target="_blank" @click="open = false" class="btn btn-primary">Pesan
