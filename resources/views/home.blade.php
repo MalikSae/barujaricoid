@@ -44,7 +44,7 @@
             </div>
 
             <div class="hero-image reveal delay-200">
-                <img src="{{ asset('images/hero.jpg') }}" alt="Produk Barujari — Air Mineral dari Gunung Rinjani">
+                <img src="{{ asset('images/hero.jpg') }}?v={{ file_exists(public_path('images/hero.jpg')) ? filemtime(public_path('images/hero.jpg')) : '2' }}" alt="Produk Barujari — Air Mineral dari Gunung Rinjani">
             </div>
 
             <div class="hero-stats reveal delay-300">
