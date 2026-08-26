@@ -114,7 +114,7 @@
                         </svg>
                     </div>
                     <h3 class="feature-title">Antar ke pintu rumah</h3>
-                    <p class="feature-desc">Pengiriman setiap hari 08.00–22.00 WITA ke seluruh Lombok.</p>
+                    <p class="feature-desc">Pengiriman setiap hari 08.00–22.00 WITA.</p>
                 </div>
                 <div class="feature-card reveal">
                     <div class="feature-icon">
